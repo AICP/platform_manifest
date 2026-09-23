@@ -8,6 +8,7 @@
   <remove-project name="platform/build" />
   <remove-project name="platform/build/soong" />
   <remove-project name="platform/cts" />
+  <remove-project name="platform/development" /> 
   <remove-project name="platform/external/android-nn-driver" />
   <remove-project name="platform/external/armnn" />
   <remove-project name="platform/external/avb" />
@@ -24,6 +25,7 @@
   <remove-project name="platform/external/libpng" /> 
   <remove-project name="platform/external/libvpx" />
   <remove-project name="platform/external/libxml2" />
+  <remove-project name="platform/external/libufdt" /> 
   <remove-project name="platform/external/mksh" />
   <remove-project name="platform/external/pdfium" />
   <remove-project name="platform/external/setupcompat" />
@@ -70,6 +72,7 @@
   <remove-project name="platform/hardware/st/nfc" />
   <remove-project name="platform/libcore" />
   <remove-project name="platform/packages/apps/Camera2" />
+  <remove-project name="platform/packages/apps/Car/Settings" /> 
   <remove-project name="platform/packages/apps/CellBroadcastReceiver"/>
   <remove-project name="platform/packages/apps/CertInstaller" />  
   <remove-project name="platform/packages/apps/Contacts"/>
@@ -86,6 +89,7 @@
   <remove-project name="platform/packages/apps/Stk" />
   <remove-project name="platform/packages/apps/Tag" />
   <remove-project name="platform/packages/apps/TV" />
+  <remove-project name="platform/packages/apps/TvSettings" /> 
   <remove-project name="platform/packages/apps/ThemePicker" />
   <remove-project name="platform/packages/apps/WallpaperPicker2" />
   <remove-project name="platform/packages/inputmethods/LatinIME" />
@@ -110,6 +114,7 @@
   <remove-project name="platform/packages/providers/DownloadProvider" />
   <remove-project name="platform/packages/providers/MediaProvider" />
   <remove-project name="platform/packages/providers/TelephonyProvider" />
+  <remove-project name="platform/packages/services/BuiltInPrintService" /> 
   <remove-project name="platform/packages/services/Car" />
   <remove-project name="platform/packages/services/Mms" />
   <remove-project name="platform/packages/services/Telecomm" />
